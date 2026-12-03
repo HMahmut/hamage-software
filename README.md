@@ -3,7 +3,7 @@
 **A compact, customizable desktop utility for Windows 11.**  
 **Windows 11 için ücretsiz masaüstü yardımcı uygulaması.**
 
-[**Get NOVA Capsule free on Microsoft Store**](https://apps.microsoft.com/detail/9P860V6W5ZJQ) · [Website](https://hmahmut.github.io/hamage-software/) · [Privacy policy / Gizlilik politikası](https://hmahmut.github.io/hamage-software/privacy.html) · [Contact / İletişim](mailto:hacibalboa@gmail.com)
+[**Get NOVA Capsule free on Microsoft Store**](https://apps.microsoft.com/detail/9P860V6W5ZJQ) · [Website](https://hmahmut.github.io/hamage-software/) · [Privacy policy / Gizlilik politikası](https://hmahmut.github.io/hamage-software/privacy.html) · [Contact / İletişim](mailto:iletisim@hamagesoft.com)
 
 **Latest released version:** NOVA Capsule **0.8.4** · Microsoft Store package **1.8.4.0**  
 **Platform:** Windows 11, x64 · **Price:** Free
@@ -36,7 +36,7 @@ Search **NOVA Capsule** in Microsoft Store if the link does not open.
 
 ## Feedback / Geri bildirim
 
-Issues, feature ideas and comments are welcome: **hacibalboa@gmail.com**  
+Issues, feature ideas and comments are welcome: **iletisim@hamagesoft.com**
 Please include your Windows version, NOVA version and reproduction steps when reporting a bug.
 
 ## About this repository
