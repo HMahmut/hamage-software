@@ -1,48 +1,35 @@
-# NOVA Capsule · Hamage Software
+# HamageSoft
 
-**A compact, customizable desktop utility for Windows 11.**  
-**Windows 11 için ücretsiz masaüstü yardımcı uygulaması.**
+[English](#english) · [hamagesoft.com](https://hamagesoft.com/)
 
-[**Get NOVA Capsule free on Microsoft Store**](https://apps.microsoft.com/detail/9P860V6W5ZJQ) · [Website](https://hmahmut.github.io/hamage-software/) · [Privacy policy / Gizlilik politikası](https://hmahmut.github.io/hamage-software/privacy.html) · [Contact / İletişim](mailto:iletisim@hamagesoft.com)
+## Türkçe
 
-**Latest released version:** NOVA Capsule **0.8.4** · Microsoft Store package **1.8.4.0**  
-**Platform:** Windows 11, x64 · **Price:** Free
+Bu depo HamageSoft’un web sitesi içindir. Uygulamaları keşfetmek, indirme durumlarını görmek veya destek almak için resmî siteyi kullan. Uygulamaların kaynak kodu ve kurulum paketleri bu depoda bulunmaz.
 
-## What can NOVA Capsule do?
+**[Tüm ürünler](https://hamagesoft.com/products/)** · [Destek ve iletişim](https://hamagesoft.com/support/) · [Gizlilik](https://hamagesoft.com/privacy/)
 
-- **Expandable media capsule:** see track details and album art; control playback and volume.
-- **8 visual themes:** including the new **Dynamic Dark** style.
-- **Built-in timer:** quick presets and countdown controls.
-- **Device notifications:** battery, power-adapter and compatible Bluetooth audio status.
-- **Desktop controls:** tray show/hide, visibility and animation preferences, monitor selection.
-- **10 interface languages**, including Arabic right-to-left layout.
-- **Local settings:** preferences are stored on your device.
+- [AlışNotu](https://hamagesoft.com/products/alisnotu/) · Fiş, fatura, iade ve garanti takibi.
+- [Hamage Video Editor](https://hamagesoft.com/products/hamage-video-editor/) · Windows için video düzenleme.
+- [Hamage Video Downloader](https://hamagesoft.com/products/video-downloader/) · Tarayıcıdan video indirme.
+- [Hamage Shot Studio](https://hamagesoft.com/products/hamage-shot-studio/) · Ekran görüntüsü yakalama ve düzenleme.
+- [Hamage New Tab](https://hamagesoft.com/products/hamage-new-tab/) · Özelleştirilebilir yeni sekme.
+- [NOVA Capsule](https://hamagesoft.com/products/nova-capsule/) · Windows 11 masaüstünde medya denetimleri, zamanlayıcı ve cihaz durumu.
+- [RuneScape Dragonwilds Server Manager](https://hamagesoft.com/products/dragonwilds-server-manager/) · Dragonwilds sunucu yönetimi.
 
-The **0.8.4 update** adds Dynamic Dark, tray visibility improvements, a Windows system notification sound option and performance optimizations. Some adapter and startup scenarios were not fully tested on physical hardware; please report any issues you encounter.
+NOVA Capsule’ın özellikleri ve resmî indirme bağlantısı kendi ürün sayfasında yer alır.
 
-## Görseller / Visual previews
+## English
 
-These are **illustrative interface previews**, not exact screenshots of a running app.
+This repository is for the HamageSoft website. Visit the official site to browse products, check download availability, or get help. Application source code and installers are not included here.
 
-![NOVA Capsule Dynamic Dark media capsule illustration](assets/nova-expanded-v084.svg)
+**[Browse all products](https://hamagesoft.com/en/products/)** · [Support and contact](https://hamagesoft.com/en/support/) · [Privacy](https://hamagesoft.com/en/privacy/)
 
-![NOVA Capsule 0.8.4 settings illustration with eight visual themes](assets/nova-settings-v084.svg)
+- [AlışNotu](https://hamagesoft.com/en/products/alisnotu/) · Track receipts, returns, and warranties.
+- [Hamage Video Editor](https://hamagesoft.com/en/products/hamage-video-editor/) · Video editing for Windows.
+- [Hamage Video Downloader](https://hamagesoft.com/en/products/video-downloader/) · Save videos from your browser.
+- [Hamage Shot Studio](https://hamagesoft.com/en/products/hamage-shot-studio/) · Capture and edit screenshots.
+- [Hamage New Tab](https://hamagesoft.com/en/products/hamage-new-tab/) · Customize your browser’s new tab page.
+- [NOVA Capsule](https://hamagesoft.com/en/products/nova-capsule/) · Media controls, a timer, and device status on the Windows 11 desktop.
+- [RuneScape Dragonwilds Server Manager](https://hamagesoft.com/en/products/dragonwilds-server-manager/) · Manage Dragonwilds servers.
 
-## Download / İndir
-
-**[Install NOVA Capsule free from Microsoft Store](https://apps.microsoft.com/detail/9P860V6W5ZJQ)**
-
-Search **NOVA Capsule** in Microsoft Store if the link does not open.
-
-## Feedback / Geri bildirim
-
-Issues, feature ideas and comments are welcome: **iletisim@hamagesoft.com**
-Please include your Windows version, NOVA version and reproduction steps when reporting a bug.
-
-## About this repository
-
-This repository hosts the **Hamage Software website** (GitHub Pages): `index.html`, `privacy.html`, `styles.css`, `main.js` and `assets/`.
-
-It **does not contain the NOVA Capsule application source code**. Please do not mistake this website repository for an open-source release of the app. Visual content and brand identity belong to Hamage Software.
-
-[Hamage Software](https://hmahmut.github.io/hamage-software/) · [Optional developer support](https://buymeacoffee.com/hamagesf)
+NOVA Capsule’s product page has its feature details and official download link.
